@@ -21,7 +21,7 @@ int main()
         {
             if (arr[j] < arr[minIndex])
             {
-                minIndex = i;
+                minIndex = j;
             }
         }
         int temp = arr[i];
@@ -38,3 +38,4 @@ int main()
 
     return 0;
 }
+
